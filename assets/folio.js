@@ -1,3 +1,4 @@
+import '/assets/wechat.js';
 function isExcludedPage(){const e=window.location.pathname.replace(/\/$/,"")||"/";if(EXCLUDED_PATHS.some((t=>e===t||e.startsWith(t+"/"))))return!0;const t=document.querySelector("[data-barba-namespace]")?.dataset.barbaNamespace;return EXCLUDED_PAGES_NS.includes(t)}
 
 function getSocket(){return _socket||(_socket=io(SOCKET_URL)),_socket}
